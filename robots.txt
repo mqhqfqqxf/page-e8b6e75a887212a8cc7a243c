@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.youtojob.cn/sitemap.xml
